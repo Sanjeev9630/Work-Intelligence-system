@@ -1,0 +1,6 @@
+pydantic
+pandas
+numpy
+networkx
+scikit-learn
+jinja2
